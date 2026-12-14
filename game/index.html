@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 fill=%27%230e1220%27/%3E%3Cpath d=%27M8 2l1.8 3.8L14 6.4l-3 3 .7 4.1L8 11.5l-3.7 2L5 9.4 2 6.4l4.2-.6z%27 fill=%27%23ffd166%27/%3E%3C/svg%3E">
+<title>Starforge Tactics — 24 Maps, 18 Classes, 12 Bosses</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0e1220; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { width: min(100vw, calc(100vh * 16 / 9)); height: auto; aspect-ratio: 16 / 9; display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Starforge Tactics: turn-based tactics with 24 maps, 18 classes, 54 foes, 12 bosses, 90 skills, 42 items and 66 medals. Click a hero to move on blue tiles, click a red foe to preview damage, then confirm."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
